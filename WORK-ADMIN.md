@@ -1,10 +1,8 @@
 # Cross-Repository Administration
 
-Global repository registry, cross-domain status, and the master calendar are maintained in `krahd/tom-work-admin`.
-
 This repository remains canonical for **Ableton Note Helper** source, tests, documentation, deployment, and project-specific technical state.
 
-Any manuscript or publication artefact belongs canonically in `krahd/academic-writing`; submission-specific professional or artistic packages belong in `krahd/professional-opportunities`; grant, funding, and compute application packages belong in `krahd/grant-applications`.
+Any manuscript or publication artefact belongs canonically in `krahd/research/academic-writing`; submission-specific professional or artistic packages belong in `krahd/professional-opportunities`; grant, funding, and compute application packages belong in `krahd/grant-applications`.
 
 ## Temporary cross-project deployment mirror
 
@@ -18,29 +16,12 @@ Canonical History Through CU source remains:
 
 The deployed mirror should be removed after `krahd/history-through-cu` has a verified direct public Pages deployment.
 
-## Mandatory synchronisation rule
+## Changes that affect other repositories
 
-`krahd/tom-work-admin` **must be kept current** whenever work here materially changes the project's administratively meaningful state. Updating the administration repository is part of completing the change, not optional later cleanup.
-
-Update this repository first for substantive project changes, then update `krahd/tom-work-admin` in the same work session when any of the following changes:
+Save substantive work and evidence here. For the changes below, update affected domain owners and `krahd/tom-work-admin` in the same work session. Follow its [shared instructions](https://github.com/krahd/tom-work-admin/blob/main/AGENTS.md) for the relevant checks and verify the results on GitHub.
 
 - project lifecycle state, scope, supported musical/reference functionality, or major technical direction;
 - release/version, deployment, public availability, compatibility, test status, or major validation milestone;
 - relationship to another active project, manuscript, submission, grant, repository, or other cross-domain dependency;
 - deadline, release target, deprecation, or other material cross-domain date;
 - current next action or major technical/content gate.
-
-## Ownership boundary
-
-Keep source, tests, documentation, deployment configuration, and project-specific evidence here. `tom-work-admin` stores only the concise cross-repository view and must point back to canonical project sources rather than duplicate them.
-
-The temporary History Through CU directory remains a generated deployment artefact whose substantive source is owned elsewhere.
-
-## Completion check
-
-Before considering a material project-state change complete, verify that:
-
-1. this repository reflects the substantive change;
-2. `krahd/tom-work-admin` reflects any resulting global status, relationship, date, or next-action change;
-3. related domain repositories are updated where the change affects them;
-4. no stale cross-domain status remains in `tom-work-admin`.
